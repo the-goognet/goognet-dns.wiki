@@ -1,1 +1,1 @@
-[Getting started](https://github.com/the-goognet-goognet-dns/wiki/Getting_started)
+[Getting started](https://github.com/the-goognet-goognet-dns/wiki/Getting-started)
