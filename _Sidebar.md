@@ -3,4 +3,4 @@
 **[Getting started](https://github.com/the-goognet-goognet-dns/wiki/Getting-started)**
 
 ### Tags
-[<p>]
+[[<p>]](https://github.com/the-goognet/goognet-dns/wiki/-p-)
