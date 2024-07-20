@@ -1,1 +1,4 @@
-[Getting started](https://github.com/the-goognet-goognet-dns/wiki/Getting-started)
+### Basic Info
+**[Getting started](https://github.com/the-goognet-goognet-dns/wiki/Getting-started)**
+
+### Tags
