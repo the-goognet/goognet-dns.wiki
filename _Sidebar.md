@@ -1,1 +1,1 @@
-Tags
+[Getting started](https://github.com/the-goognet-goognet-dns/wiki/Getting started)
